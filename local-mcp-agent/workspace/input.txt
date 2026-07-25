@@ -1,0 +1,1 @@
+Research topic: Explain the difference between REST APIs and WebSockets. Keep it simple.
